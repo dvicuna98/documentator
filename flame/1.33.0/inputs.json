@@ -1,0 +1,89 @@
+{
+    "category": "inputs",
+    "desc": "Touch, keyboard, mouse, gesture handling",
+    "sections": {
+        "overview": {
+            "url": "/flame/inputs/inputs.html",
+            "desc": "Input system overview",
+            "keywords": [
+                "input",
+                "touch",
+                "keyboard",
+                "mouse",
+                "gesture"
+            ]
+        },
+        "tap": {
+            "url": "/flame/inputs/tap_events.html",
+            "desc": "onTapDown, onTapUp, onTapCancel, onLongTapDown, TapCallbacks mixin",
+            "keywords": [
+                "tap",
+                "onTapDown",
+                "onTapUp",
+                "TapCallbacks",
+                "click",
+                "touch",
+                "press"
+            ],
+            "anchors": {
+                "ontapdown": "#ontapdown",
+                "ontapup": "#ontapup",
+                "longtap": "#onlongtapdown",
+                "mixin": "#tapcallbacks"
+            }
+        },
+        "drag": {
+            "url": "/flame/inputs/drag_events.html",
+            "desc": "onDragStart, onDragUpdate, onDragEnd, DragCallbacks mixin",
+            "keywords": [
+                "drag",
+                "onDragStart",
+                "onDragUpdate",
+                "DragCallbacks",
+                "swipe",
+                "move"
+            ]
+        },
+        "keyboard": {
+            "url": "/flame/inputs/keyboard_input.html",
+            "desc": "KeyboardHandler mixin, onKeyEvent, game-level and component-level",
+            "keywords": [
+                "keyboard",
+                "KeyboardHandler",
+                "onKeyEvent",
+                "keys",
+                "arrow",
+                "WASD",
+                "focus"
+            ],
+            "anchors": {
+                "game_level": "#receive-keyboard-events-in-a-game-level",
+                "component_level": "#receive-keyboard-events-in-a-component-level",
+                "focus": "#controlling-focus"
+            }
+        },
+        "gesture": {
+            "url": "/flame/inputs/gesture_input.html",
+            "desc": "Gesture recognizers: pan, scale, multi-touch",
+            "keywords": [
+                "gesture",
+                "pan",
+                "scale",
+                "pinch",
+                "zoom",
+                "multi-touch"
+            ]
+        },
+        "pointer": {
+            "url": "/flame/inputs/pointer_events.html",
+            "desc": "Pointer events: hover, scroll, mouse buttons",
+            "keywords": [
+                "pointer",
+                "hover",
+                "scroll",
+                "mouse",
+                "cursor"
+            ]
+        }
+    }
+}

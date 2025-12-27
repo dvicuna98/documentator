@@ -1,0 +1,67 @@
+{
+    "category": "layout",
+    "desc": "Layout components for UI arrangement",
+    "sections": {
+        "overview": {
+            "url": "/flame/layout/layout.html",
+            "desc": "Layout system overview",
+            "keywords": [
+                "layout",
+                "arrange",
+                "position",
+                "UI"
+            ]
+        },
+        "align": {
+            "url": "/flame/layout/align_component.html",
+            "desc": "AlignComponent for positioning relative to parent",
+            "keywords": [
+                "AlignComponent",
+                "align",
+                "center",
+                "topLeft",
+                "bottomRight"
+            ]
+        },
+        "row": {
+            "url": "/flame/layout/row_component.html",
+            "desc": "RowComponent for horizontal layouts",
+            "keywords": [
+                "RowComponent",
+                "row",
+                "horizontal",
+                "flex"
+            ]
+        },
+        "column": {
+            "url": "/flame/layout/column_component.html",
+            "desc": "ColumnComponent for vertical layouts",
+            "keywords": [
+                "ColumnComponent",
+                "column",
+                "vertical",
+                "flex"
+            ]
+        },
+        "expanded": {
+            "url": "/flame/layout/expanded_component.html",
+            "desc": "ExpandedComponent for flexible sizing",
+            "keywords": [
+                "ExpandedComponent",
+                "expand",
+                "flex",
+                "fill"
+            ]
+        },
+        "padding": {
+            "url": "/flame/layout/padding_component.html",
+            "desc": "PaddingComponent for spacing",
+            "keywords": [
+                "PaddingComponent",
+                "padding",
+                "margin",
+                "space"
+            ]
+        }
+    }
+}

@@ -1,0 +1,137 @@
+{
+    "name": "Flame Engine",
+    "version": "1.33.0",
+    "version_alias": "latest",
+    "last_updated": "2025-12-27",
+    "base_url": "https://docs.flame-engine.org/latest",
+    "github": "https://github.com/flame-engine/flame",
+    "categories": {
+        "core": {
+            "file": "core.json",
+            "desc": "FlameGame, game loop, lifecycle, widget",
+            "keywords": [
+                "FlameGame",
+                "onLoad",
+                "update",
+                "render",
+                "GameWidget",
+                "lifecycle"
+            ]
+        },
+        "components": {
+            "file": "components.json",
+            "desc": "Sprites, animations, shapes, parallax, position",
+            "keywords": [
+                "Component",
+                "Sprite",
+                "animation",
+                "shape",
+                "position",
+                "children"
+            ]
+        },
+        "inputs": {
+            "file": "inputs.json",
+            "desc": "Touch, keyboard, mouse, gestures",
+            "keywords": [
+                "tap",
+                "drag",
+                "keyboard",
+                "gesture",
+                "touch",
+                "click"
+            ]
+        },
+        "collision": {
+            "file": "collision.json",
+            "desc": "Hitboxes, collision detection, raycasting",
+            "keywords": [
+                "collision",
+                "hitbox",
+                "raycast",
+                "detect",
+                "collide"
+            ]
+        },
+        "camera": {
+            "file": "camera.json",
+            "desc": "Camera, viewport, world, zoom, follow",
+            "keywords": [
+                "camera",
+                "viewport",
+                "World",
+                "zoom",
+                "follow"
+            ]
+        },
+        "effects": {
+            "file": "effects.json",
+            "desc": "Move, rotate, scale, opacity, color effects",
+            "keywords": [
+                "effect",
+                "move",
+                "rotate",
+                "scale",
+                "fade",
+                "animate"
+            ]
+        },
+        "rendering": {
+            "file": "rendering.json",
+            "desc": "Images, sprites, particles, text, shaders",
+            "keywords": [
+                "image",
+                "sprite",
+                "particle",
+                "text",
+                "shader",
+                "draw"
+            ]
+        },
+        "layout": {
+            "file": "layout.json",
+            "desc": "Row, Column, Align, Padding components",
+            "keywords": [
+                "layout",
+                "row",
+                "column",
+                "align",
+                "padding"
+            ]
+        },
+        "router": {
+            "file": "router.json",
+            "desc": "Navigation, routes, overlays, screens",
+            "keywords": [
+                "router",
+                "route",
+                "navigation",
+                "screen",
+                "overlay"
+            ]
+        },
+        "other": {
+            "file": "other.json",
+            "desc": "Debug, utils, performance, platforms",
+            "keywords": [
+                "debug",
+                "util",
+                "performance",
+                "platform"
+            ]
+        },
+        "bridge_packages": {
+            "file": "bridge_packages.json",
+            "desc": "Audio, physics, Tiled, Bloc, Rive, Spine",
+            "keywords": [
+                "audio",
+                "physics",
+                "tiled",
+                "bloc",
+                "rive",
+                "spine",
+                "forge2d"
+            ]
+        }
+    }
+}

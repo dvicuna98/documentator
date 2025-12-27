@@ -1,0 +1,130 @@
+{
+    "category": "components",
+    "desc": "All component types, sprites, animations, shapes, lifecycle",
+    "sections": {
+        "base": {
+            "url": "/flame/components.html",
+            "desc": "Component base class, lifecycle (onLoad, onMount, onRemove), children, priority, keys",
+            "keywords": [
+                "Component",
+                "lifecycle",
+                "onLoad",
+                "onMount",
+                "onRemove",
+                "add",
+                "remove",
+                "children",
+                "priority"
+            ],
+            "anchors": {
+                "lifecycle": "#component-lifecycle",
+                "priority": "#priority",
+                "children": "#composability-of-components",
+                "keys": "#component-keys",
+                "visibility": "#visibility-of-components",
+                "querying": "#querying-child-components"
+            }
+        },
+        "position": {
+            "url": "/flame/components.html#positioncomponent",
+            "desc": "PositionComponent: position, size, scale, angle, anchor point",
+            "keywords": [
+                "PositionComponent",
+                "position",
+                "size",
+                "scale",
+                "angle",
+                "anchor",
+                "x",
+                "y"
+            ]
+        },
+        "sprite": {
+            "url": "/flame/components.html#spritecomponent",
+            "desc": "SpriteComponent for static images",
+            "keywords": [
+                "SpriteComponent",
+                "sprite",
+                "image",
+                "static"
+            ]
+        },
+        "sprite_animation": {
+            "url": "/flame/components.html#spriteanimationcomponent",
+            "desc": "SpriteAnimationComponent for animated sprites, frame by frame",
+            "keywords": [
+                "SpriteAnimationComponent",
+                "animation",
+                "frames",
+                "animate",
+                "spritesheet"
+            ]
+        },
+        "sprite_group": {
+            "url": "/flame/components.html#spriteanimationgroupcomponent",
+            "desc": "SpriteAnimationGroupComponent for multiple animation states (idle, run, jump)",
+            "keywords": [
+                "SpriteAnimationGroupComponent",
+                "states",
+                "idle",
+                "run",
+                "jump",
+                "group"
+            ]
+        },
+        "parallax": {
+            "url": "/flame/components.html#parallaxcomponent",
+            "desc": "ParallaxComponent for scrolling backgrounds with depth",
+            "keywords": [
+                "ParallaxComponent",
+                "parallax",
+                "background",
+                "scroll",
+                "layers"
+            ]
+        },
+        "shapes": {
+            "url": "/flame/components.html#shapecomponents",
+            "desc": "CircleComponent, RectangleComponent, PolygonComponent",
+            "keywords": [
+                "CircleComponent",
+                "RectangleComponent",
+                "PolygonComponent",
+                "shape",
+                "circle",
+                "rectangle"
+            ]
+        },
+        "spawn": {
+            "url": "/flame/components.html#spawncomponent",
+            "desc": "SpawnComponent for spawning entities at intervals",
+            "keywords": [
+                "SpawnComponent",
+                "spawn",
+                "interval",
+                "timer",
+                "enemy"
+            ]
+        },
+        "tilemap": {
+            "url": "/flame/components.html#isometrictilemapcomponent",
+            "desc": "IsometricTileMapComponent for isometric maps",
+            "keywords": [
+                "IsometricTileMapComponent",
+                "tilemap",
+                "isometric",
+                "tiles"
+            ]
+        },
+        "nine_tile": {
+            "url": "/flame/components.html#ninetileboxcomponent",
+            "desc": "NineTileBoxComponent for scalable UI elements",
+            "keywords": [
+                "NineTileBoxComponent",
+                "nine patch",
+                "nine tile",
+                "UI"
+            ]
+        }
+    }
+}

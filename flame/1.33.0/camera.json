@@ -1,0 +1,37 @@
+{
+    "category": "camera",
+    "desc": "Camera, viewport, world, following, zoom",
+    "sections": {
+        "overview": {
+            "url": "/flame/camera.html",
+            "desc": "CameraComponent, World, viewport, viewfinder, backdrop",
+            "keywords": [
+                "camera",
+                "CameraComponent",
+                "World",
+                "viewport",
+                "viewfinder"
+            ],
+            "anchors": {
+                "world": "#world",
+                "camera_component": "#cameracomponent",
+                "fixed_resolution": "#cameracomponent-with-fixed-resolution",
+                "viewport": "#viewport",
+                "viewfinder": "#viewfinder",
+                "backdrop": "#backdrop"
+            }
+        },
+        "controls": {
+            "url": "/flame/camera.html#camera-controls",
+            "desc": "follow, moveTo, zoom, visibleWorldRect, canSee",
+            "keywords": [
+                "follow",
+                "moveTo",
+                "zoom",
+                "pan",
+                "visibleWorldRect",
+                "canSee"
+            ]
+        }
+    }
+}

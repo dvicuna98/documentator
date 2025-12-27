@@ -1,0 +1,98 @@
+{
+    "category": "rendering",
+    "desc": "Images, sprites, animations, particles, text, shaders",
+    "sections": {
+        "overview": {
+            "url": "/flame/rendering/rendering.html",
+            "desc": "Rendering system overview",
+            "keywords": [
+                "render",
+                "draw",
+                "paint",
+                "canvas"
+            ]
+        },
+        "images": {
+            "url": "/flame/rendering/images.html",
+            "desc": "Loading images, Sprite, SpriteSheet, Animation, SpriteBatch",
+            "keywords": [
+                "image",
+                "load",
+                "Sprite",
+                "SpriteSheet",
+                "Animation",
+                "SpriteBatch"
+            ],
+            "anchors": {
+                "loading": "#loading-images",
+                "sprite": "#sprite",
+                "spritesheet": "#spritesheet",
+                "animation": "#animation",
+                "network": "#loading-images-over-the-network"
+            }
+        },
+        "particles": {
+            "url": "/flame/rendering/particles.html",
+            "desc": "Particle system for explosions, fire, smoke",
+            "keywords": [
+                "Particle",
+                "particles",
+                "explosion",
+                "fire",
+                "smoke",
+                "emit"
+            ]
+        },
+        "text": {
+            "url": "/flame/rendering/text_rendering.html",
+            "desc": "Text rendering, TextComponent, fonts",
+            "keywords": [
+                "text",
+                "TextComponent",
+                "font",
+                "render text",
+                "label"
+            ]
+        },
+        "shaders": {
+            "url": "/flame/rendering/post_processing.html",
+            "desc": "Post processing, fragment shaders",
+            "keywords": [
+                "shader",
+                "post processing",
+                "fragment",
+                "GLSL"
+            ]
+        },
+        "palette": {
+            "url": "/flame/rendering/palette.html",
+            "desc": "Colors and Palette helpers",
+            "keywords": [
+                "color",
+                "palette",
+                "Paint",
+                "Color"
+            ]
+        },
+        "decorators": {
+            "url": "/flame/rendering/decorators.html",
+            "desc": "Decorators: rotate3d, shadow, blur",
+            "keywords": [
+                "decorator",
+                "rotate3d",
+                "shadow",
+                "blur"
+            ]
+        },
+        "layers": {
+            "url": "/flame/rendering/layers.html",
+            "desc": "Layers and Snapshots for caching",
+            "keywords": [
+                "layer",
+                "snapshot",
+                "cache",
+                "prerender"
+            ]
+        }
+    }
+}

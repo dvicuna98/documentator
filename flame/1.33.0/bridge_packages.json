@@ -1,0 +1,172 @@
+{
+    "category": "bridge_packages",
+    "desc": "Extensions: audio, physics, tilemaps, state management, animations",
+    "sections": {
+        "overview": {
+            "url": "/bridge_packages/bridge_packages.html",
+            "desc": "All bridge packages overview",
+            "keywords": [
+                "bridge",
+                "package",
+                "extension",
+                "plugin"
+            ]
+        },
+        "audio": {
+            "url": "/bridge_packages/flame_audio/flame_audio.html",
+            "desc": "Sound effects, music, audio pools",
+            "keywords": [
+                "audio",
+                "sound",
+                "music",
+                "play",
+                "sfx",
+                "bgm"
+            ]
+        },
+        "forge2d": {
+            "url": "/bridge_packages/flame_forge2d/flame_forge2d.html",
+            "desc": "Box2D physics engine, rigid bodies, joints",
+            "keywords": [
+                "physics",
+                "forge2d",
+                "Box2D",
+                "body",
+                "joint",
+                "gravity",
+                "rigid body"
+            ]
+        },
+        "tiled": {
+            "url": "/bridge_packages/flame_tiled/flame_tiled.html",
+            "desc": "Tiled map editor integration, TMX files",
+            "keywords": [
+                "tiled",
+                "tilemap",
+                "TMX",
+                "map editor",
+                "level design"
+            ]
+        },
+        "bloc": {
+            "url": "/bridge_packages/flame_bloc/flame_bloc.html",
+            "desc": "State management with Bloc pattern",
+            "keywords": [
+                "bloc",
+                "state",
+                "state management",
+                "FlameBlocProvider"
+            ]
+        },
+        "riverpod": {
+            "url": "/bridge_packages/flame_riverpod/flame_riverpod.html",
+            "desc": "Riverpod state management",
+            "keywords": [
+                "riverpod",
+                "state",
+                "provider",
+                "reactive"
+            ]
+        },
+        "rive": {
+            "url": "/bridge_packages/flame_rive/flame_rive.html",
+            "desc": "Rive interactive animations",
+            "keywords": [
+                "rive",
+                "animation",
+                "interactive",
+                "vector"
+            ]
+        },
+        "spine": {
+            "url": "/bridge_packages/flame_spine/flame_spine.html",
+            "desc": "Spine skeletal animations",
+            "keywords": [
+                "spine",
+                "skeletal",
+                "animation",
+                "bones"
+            ]
+        },
+        "lottie": {
+            "url": "/bridge_packages/flame_lottie/flame_lottie.html",
+            "desc": "Lottie animations",
+            "keywords": [
+                "lottie",
+                "animation",
+                "json",
+                "after effects"
+            ]
+        },
+        "svg": {
+            "url": "/bridge_packages/flame_svg/flame_svg.html",
+            "desc": "SVG rendering",
+            "keywords": [
+                "svg",
+                "vector",
+                "scalable"
+            ]
+        },
+        "fire_atlas": {
+            "url": "/bridge_packages/flame_fire_atlas/flame_fire_atlas.html",
+            "desc": "Texture atlas creation and loading",
+            "keywords": [
+                "atlas",
+                "texture atlas",
+                "fire atlas",
+                "spritesheet"
+            ]
+        },
+        "behaviors": {
+            "url": "/bridge_packages/flame_behaviors/flame_behaviors.html",
+            "desc": "Entity-Behavior pattern for game logic",
+            "keywords": [
+                "behavior",
+                "entity",
+                "pattern",
+                "separation",
+                "logic"
+            ]
+        },
+        "oxygen": {
+            "url": "/bridge_packages/flame_oxygen/flame_oxygen.html",
+            "desc": "ECS (Entity Component System) alternative",
+            "keywords": [
+                "oxygen",
+                "ECS",
+                "entity component system"
+            ]
+        },
+        "isolate": {
+            "url": "/bridge_packages/flame_isolate/flame_isolate.html",
+            "desc": "Offload computations to separate threads",
+            "keywords": [
+                "isolate",
+                "thread",
+                "parallel",
+                "compute",
+                "background"
+            ]
+        },
+        "network_assets": {
+            "url": "/bridge_packages/flame_network_assets/flame_network_assets.html",
+            "desc": "Load assets from network/URLs",
+            "keywords": [
+                "network",
+                "download",
+                "URL",
+                "remote assets"
+            ]
+        },
+        "console": {
+            "url": "/bridge_packages/flame_console/flame_console.html",
+            "desc": "Debug terminal overlay",
+            "keywords": [
+                "console",
+                "terminal",
+                "debug",
+                "command"
+            ]
+        }
+    }
+}

@@ -1,0 +1,104 @@
+{
+    "category": "effects",
+    "desc": "Animations, transitions, movement effects",
+    "sections": {
+        "overview": {
+            "url": "/flame/effects/effects.html",
+            "desc": "Effect system overview, EffectController, creating custom effects",
+            "keywords": [
+                "effect",
+                "Effect",
+                "EffectController",
+                "animation",
+                "transition"
+            ]
+        },
+        "controllers": {
+            "url": "/flame/effects/effect_controllers.html",
+            "desc": "Duration, speed, curve, infinite, sequence controllers",
+            "keywords": [
+                "EffectController",
+                "duration",
+                "curve",
+                "infinite",
+                "sequence",
+                "reverse"
+            ]
+        },
+        "move": {
+            "url": "/flame/effects/move_effects.html",
+            "desc": "MoveEffect, MoveToEffect, MoveByEffect, MoveAlongPathEffect",
+            "keywords": [
+                "MoveEffect",
+                "MoveToEffect",
+                "MoveByEffect",
+                "move",
+                "path",
+                "tween"
+            ]
+        },
+        "rotate": {
+            "url": "/flame/effects/rotate_effects.html",
+            "desc": "RotateEffect for rotating components",
+            "keywords": [
+                "RotateEffect",
+                "rotate",
+                "spin",
+                "angle"
+            ]
+        },
+        "scale": {
+            "url": "/flame/effects/scale_effects.html",
+            "desc": "ScaleEffect for scaling components",
+            "keywords": [
+                "ScaleEffect",
+                "scale",
+                "grow",
+                "shrink",
+                "size"
+            ]
+        },
+        "color": {
+            "url": "/flame/effects/color_effects.html",
+            "desc": "ColorEffect for color transitions and tinting",
+            "keywords": [
+                "ColorEffect",
+                "color",
+                "tint",
+                "fade",
+                "transition"
+            ]
+        },
+        "opacity": {
+            "url": "/flame/effects/opacity_effects.html",
+            "desc": "OpacityEffect for fade in/out",
+            "keywords": [
+                "OpacityEffect",
+                "opacity",
+                "fade",
+                "alpha",
+                "transparent"
+            ]
+        },
+        "sequence": {
+            "url": "/flame/effects/sequence_effect.html",
+            "desc": "SequenceEffect for chaining multiple effects",
+            "keywords": [
+                "SequenceEffect",
+                "sequence",
+                "chain",
+                "multiple"
+            ]
+        },
+        "remove": {
+            "url": "/flame/effects/remove_effect.html",
+            "desc": "RemoveEffect to remove component after effect completes",
+            "keywords": [
+                "RemoveEffect",
+                "remove",
+                "destroy",
+                "delete"
+            ]
+        }
+    }
+}

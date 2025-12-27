@@ -1,0 +1,60 @@
+{
+    "category": "collision",
+    "desc": "Collision detection, hitboxes, raycasting",
+    "sections": {
+        "overview": {
+            "url": "/flame/collision_detection.html",
+            "desc": "HasCollisionDetection mixin, CollisionCallbacks",
+            "keywords": [
+                "collision",
+                "HasCollisionDetection",
+                "CollisionCallbacks",
+                "detect"
+            ],
+            "anchors": {
+                "mixins": "#mixins",
+                "callbacks": "#collisioncallbacks",
+                "order": "#collision-order"
+            }
+        },
+        "hitboxes": {
+            "url": "/flame/collision_detection.html#shapehitbox",
+            "desc": "ShapeHitbox, CollisionType (active, passive, inactive)",
+            "keywords": [
+                "hitbox",
+                "ShapeHitbox",
+                "CollisionType",
+                "active",
+                "passive"
+            ],
+            "anchors": {
+                "polygon": "#polygonhitbox",
+                "rectangle": "#rectanglehitbox",
+                "circle": "#circlehitbox",
+                "composite": "#compositehitbox",
+                "screen": "#screenhitbox"
+            }
+        },
+        "raycast": {
+            "url": "/flame/collision_detection.html#ray-casting-and-ray-tracing",
+            "desc": "Ray casting and ray tracing for line-of-sight, laser beams",
+            "keywords": [
+                "raycast",
+                "ray casting",
+                "ray tracing",
+                "line of sight",
+                "laser"
+            ]
+        },
+        "quadtree": {
+            "url": "/flame/collision_detection.html#quad-tree-broad-phase",
+            "desc": "QuadTree broad phase for optimized collision with many objects",
+            "keywords": [
+                "quadtree",
+                "optimization",
+                "broad phase",
+                "performance"
+            ]
+        }
+    }
+}

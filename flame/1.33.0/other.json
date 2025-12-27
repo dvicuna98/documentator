@@ -1,0 +1,60 @@
+{
+    "category": "other",
+    "desc": "Debugging, utilities, performance, platforms",
+    "sections": {
+        "debug": {
+            "url": "/flame/other/debug.html",
+            "desc": "Debug features, visual debugging, FPS counter",
+            "keywords": [
+                "debug",
+                "debugMode",
+                "FPS",
+                "hitbox",
+                "visual"
+            ]
+        },
+        "utils": {
+            "url": "/flame/other/util.html",
+            "desc": "Utility functions and helpers",
+            "keywords": [
+                "util",
+                "utility",
+                "helper",
+                "math"
+            ]
+        },
+        "widgets": {
+            "url": "/flame/other/widgets.html",
+            "desc": "Flame widgets for Flutter integration",
+            "keywords": [
+                "widget",
+                "Flutter",
+                "SpriteButton",
+                "SpriteWidget"
+            ]
+        },
+        "performance": {
+            "url": "/flame/other/performance.html",
+            "desc": "Performance optimization tips",
+            "keywords": [
+                "performance",
+                "optimization",
+                "FPS",
+                "lag",
+                "slow"
+            ]
+        },
+        "platforms": {
+            "url": "/flame/platforms.html",
+            "desc": "Platform-specific (mobile, web, desktop)",
+            "keywords": [
+                "platform",
+                "mobile",
+                "web",
+                "desktop",
+                "iOS",
+                "Android"
+            ]
+        }
+    }
+}

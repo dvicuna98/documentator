@@ -1,0 +1,36 @@
+{
+    "category": "router",
+    "desc": "Screen navigation, routes, overlays",
+    "sections": {
+        "overview": {
+            "url": "/flame/router.html",
+            "desc": "RouterComponent for navigation between screens/levels",
+            "keywords": [
+                "Router",
+                "RouterComponent",
+                "navigation",
+                "screen",
+                "level",
+                "scene"
+            ],
+            "anchors": {
+                "route": "#route",
+                "world_route": "#worldroute",
+                "overlay_route": "#overlayroute",
+                "value_route": "#valueroute"
+            }
+        },
+        "overlays": {
+            "url": "/flame/overlays.html",
+            "desc": "Overlay system for Flutter widgets (menus, HUD, dialogs)",
+            "keywords": [
+                "overlay",
+                "Flutter widget",
+                "menu",
+                "HUD",
+                "dialog",
+                "pause menu"
+            ]
+        }
+    }
+}

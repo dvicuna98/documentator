@@ -1,0 +1,60 @@
+{
+    "category": "core",
+    "desc": "Game loop, FlameGame class, lifecycle, widget integration",
+    "sections": {
+        "getting_started": {
+            "url": "/",
+            "desc": "Installation, about Flame, first steps",
+            "keywords": [
+                "install",
+                "setup",
+                "pubspec",
+                "flutter pub add"
+            ]
+        },
+        "game": {
+            "url": "/flame/game.html",
+            "desc": "FlameGame class, game loop, onLoad, update, render, pause/resume, lifecycle, debug mode",
+            "keywords": [
+                "FlameGame",
+                "onLoad",
+                "update",
+                "render",
+                "game loop",
+                "lifecycle",
+                "pause",
+                "resume",
+                "debug"
+            ],
+            "anchors": {
+                "game_loop": "#game-loop",
+                "lifecycle": "#lifecycle",
+                "debug_mode": "#debug-mode",
+                "pause_resume": "#pause-resuming-stepping-game-execution",
+                "background_color": "#change-background-color"
+            }
+        },
+        "game_widget": {
+            "url": "/flame/game_widget.html",
+            "desc": "GameWidget, embedding game in Flutter, overlays, loading screen",
+            "keywords": [
+                "GameWidget",
+                "widget",
+                "Flutter",
+                "overlay",
+                "loading"
+            ]
+        },
+        "structure": {
+            "url": "/flame/structure.html",
+            "desc": "Assets folder structure, images, audio, loading",
+            "keywords": [
+                "assets",
+                "folder",
+                "structure",
+                "images",
+                "load"
+            ]
+        }
+    }
+}
